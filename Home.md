@@ -1,7 +1,5 @@
 ## 微信小程序 demo / 开发工具 / 文档资源
 
-资源是 [v2ex](https://www.v2ex.com/t/308015#reply60) 群里小伙伴贡献的。
-
 ### Demo 下载
 
 https://pan.baidu.com/s/1mi4iwZY 密码: 1zpu
